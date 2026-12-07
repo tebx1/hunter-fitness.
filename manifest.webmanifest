@@ -1,0 +1,9 @@
+{
+  "name": "Hunter Fitness",
+  "short_name": "Hunter Fit",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#070b17",
+  "theme_color": "#080d1c",
+  "description": "Solo Leveling-inspired workout, nutrition, and weight tracker."
+}
